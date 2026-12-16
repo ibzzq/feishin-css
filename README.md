@@ -28,7 +28,7 @@ Dark panels, soft colour glow, and blurred album art behind your lyrics.
 
 ## 📥 Download
 
-1. Go to the **[latest release](https://l.ibzz.uk/z/feishin-css-release)** and download the `.zip` file.
+1. Go to the **[latest release](https://ibzz.uk/z/feishin-css-release)** and download the `.zip` file.
    *Can't find it? [Use this link](https://ibzz.uk/z/feishin-css-release), which goes straight to the releases.*
 2. Unzip it. You'll see a `.json` and a `.css` file for every theme.
 
